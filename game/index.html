@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cinderbanner Tactics - turn-based tactics on the salt flats</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="topbar">
+  <div id="brand">
+    <h1>Cinderbanner Tactics</h1>
+    <p id="mission-line">Six bannerfolk. One ash warlord. Terrain decides.</p>
+  </div>
+  <div id="objective-box">
+    <span id="objective-label">Objective</span>
+    <strong id="objective-text">Rout the raiders</strong>
+    <span id="objective-sub"></span>
+  </div>
+  <nav id="top-actions">
+    <button id="btn-missions" type="button">Missions</button>
+    <button id="btn-threat" type="button" aria-pressed="false">Threat (T)</button>
+    <button id="btn-sound" type="button" aria-pressed="true">Sound (M)</button>
+    <button id="btn-help" type="button">How to play</button>
+  </nav>
+</header>
+
+<div id="turn-strip" aria-label="Turn order"></div>
+
+<main id="layout">
+  <section id="board-column">
+    <div id="board-wrap">
+      <canvas id="board" width="768" height="576" tabindex="0"
+        aria-label="Battle grid. Click a blue tile to move, click a foe in range to see the damage forecast."></canvas>
+      <div id="phase-banner" hidden></div>
+      <div id="screen-overlay" hidden></div>
+    </div>
+    <div id="legend-box">
+      <h2>Terrain</h2>
+      <div id="legend"></div>
+    </div>
+  </section>
+
+  <aside id="sidebar">
+    <div id="active-banner"></div>
+    <div id="unit-card"></div>
+    <div id="forecast"></div>
+    <div id="action-bar"></div>
+    <div id="log-box">
+      <h2>Battle log</h2>
+      <div id="battle-log"></div>
+    </div>
+  </aside>
+</main>
+
+<footer id="controls-line"></footer>
+
+<script type="module" src="src/battle-controller.js"></script>
+</body>
+</html>
